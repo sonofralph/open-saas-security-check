@@ -1,0 +1,9 @@
+{
+  "name": "open-saas-security-check",
+  "version": "0.0.1",
+  "description": "A free, open, black-box security check that small organizations can run against any web app they depend on.",
+  "type": "module",
+  "bin": { "saas-check": "check.mjs" },
+  "license": "Apache-2.0",
+  "engines": { "node": ">=20" }
+}
